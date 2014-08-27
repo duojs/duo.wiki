@@ -1,10 +1,10 @@
 ## components
 
-### component/dropdown:index.css
+### component/dropdownindex.css
 
    - component/menu
 
-### yields/skeleton:skeleton.css
+### yields/skeletonskeleton.css
 
    - layout.css
    - base.css
