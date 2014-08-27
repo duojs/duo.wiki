@@ -1,4 +1,4 @@
-## components
+## component
 
 - component/dropdown:index.css
 
