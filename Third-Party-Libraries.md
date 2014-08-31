@@ -2,7 +2,7 @@
 
 - [duo-test](https://github.com/duojs/test): Easily test components locally, through phantomjs, or saucelabs.
 
-## Transform Plugins
+## Plugins
 
 - [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
 - [duo-jade](https://github.com/duojs/jade): Require `jade` files in Duo.
