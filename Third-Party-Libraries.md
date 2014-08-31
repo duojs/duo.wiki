@@ -1,3 +1,9 @@
+# Third Party Libraries
+
+This page tracks all the hard work being done outside of the core Duo library. 
+
+If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) organization, open an issue and create a repository for you!
+
 ## CLI Commands
 
 - [duo-test](https://github.com/duojs/test): Easily test components locally, through phantomjs, or saucelabs.
