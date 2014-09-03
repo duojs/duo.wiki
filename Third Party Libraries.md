@@ -21,3 +21,4 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-hogan](https://github.com/tetsuo/duo-hogan): Require [hogan](http://twitter.github.io/hogan.js/) templates in Duo.
 - [duo-jsonlint](https://github.com/kazupon/duo-jsonlint): jsonlint in Duo.
 - [duo-less](https://github.com/dominicbarnes/duo-less): Transform [LESS](http://lesscss.org/) into CSS
+- [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
