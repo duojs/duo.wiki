@@ -7,6 +7,7 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 ## CLI Commands
 
 - [duo-test](https://github.com/duojs/test): Easily test components locally, through phantomjs, or saucelabs.
+- [duo-serve](https://github.com/dominicbarnes/duo-serve): Easily serve up a duo package locally during development.
 
 ## Plugins
 
