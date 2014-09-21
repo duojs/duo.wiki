@@ -13,7 +13,7 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 
 - [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
 - [duo-jade](https://github.com/duojs/jade): Require `jade` files in Duo.
-- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace](github.com/reworkcss/css-whitespace) plugin.
+- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace](https://github.com/reworkcss/css-whitespace) plugin.
 - [duo-myth](https://github.com/duojs/myth): Transform css using [myth](https://github.com/segmentio/myth)
 - [duosass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
 - [duo-stylus](https://github.com/stephenmathieson/duo-stylus): Compile stylus files in Duo
