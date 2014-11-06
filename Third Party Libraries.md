@@ -12,17 +12,24 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 
 ## Plugins
 
-- [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
+#### New File Types
 - [duo-jade](https://github.com/duojs/jade): Require `jade` files in Duo.
-- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace](https://github.com/reworkcss/css-whitespace) plugin.
-- [duo-myth](https://github.com/duojs/myth): Transform css using [myth](https://github.com/segmentio/myth)
-- [duosass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
+- [duo-yaml](https://github.com/jasonkuhrt/duo-yaml) Require `.yaml` or `.yml` files in Duo.
+- [duo-less](https://github.com/dominicbarnes/duo-less): Transform [LESS](http://lesscss.org/) into CSS
 - [duo-stylus](https://github.com/stephenmathieson/duo-stylus): Compile stylus files in Duo
+- [duo-hogan](https://github.com/tetsuo/duo-hogan): Require [hogan](http://twitter.github.io/hogan.js/) templates in Duo.
+- [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
+- [duosass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
+
+
+#### Transformations
+- [duo-myth](https://github.com/duojs/myth): Transform css using [myth](https://github.com/segmentio/myth)
+- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace]
 - [duo-regenerator](https://github.com/stephenmathieson/duo-regenerator): Use generators in Duo.
 - [duo-autoprefixer](https://github.com/shinnn/duo-autoprefixer): [Autoprefixer](https://github.com/ai/autoprefixer) for Duo.
-- [duo-hogan](https://github.com/tetsuo/duo-hogan): Require [hogan](http://twitter.github.io/hogan.js/) templates in Duo.
+
+#### Other
+- [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
+(https://github.com/reworkcss/css-whitespace) plugin.
 - [duo-jsonlint](https://github.com/kazupon/duo-jsonlint): jsonlint in Duo.
-- [duo-less](https://github.com/dominicbarnes/duo-less): Transform [LESS](http://lesscss.org/) into CSS
-- [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
 - [duo-env](https://github.com/jasonkuhrt/duo-env) Expose process.env
-- [duo-yaml](https://github.com/jasonkuhrt/duo-yaml) Require `.yaml` or `.yml` files in Duo.
