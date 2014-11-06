@@ -25,4 +25,4 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-less](https://github.com/dominicbarnes/duo-less): Transform [LESS](http://lesscss.org/) into CSS
 - [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
 - [duo-env](https://github.com/jasonkuhrt/duo-env) Expose process.env
-- [duo-yaml](https://github.com/jasonkuhrt/duo-env) Require `.yaml` or `.yml` files in Duo.
+- [duo-yaml](https://github.com/jasonkuhrt/duo-yaml) Require `.yaml` or `.yml` files in Duo.
