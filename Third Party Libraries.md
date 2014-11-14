@@ -24,13 +24,12 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 
 #### Transformations
 - [duo-myth](https://github.com/duojs/myth): Transform css using [myth](https://github.com/segmentio/myth)
-- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace]
+- [duo-whitespace](https://github.com/duojs/whitespace): Transform CSS using the [whitespace](https://github.com/reworkcss/css-whitespace) plugin.
 - [duo-regenerator](https://github.com/stephenmathieson/duo-regenerator): Use generators in Duo.
 - [duo-autoprefixer](https://github.com/shinnn/duo-autoprefixer): [Autoprefixer](https://github.com/ai/autoprefixer) for Duo.
 - [duo-6to5](https://github.com/bdo-labs/duo6to5) Convert ES6 JavaScript into ES5 via [6to5](https://github.com/6to5/6to5)
 
 #### Other
 - [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
-(https://github.com/reworkcss/css-whitespace) plugin.
 - [duo-jsonlint](https://github.com/kazupon/duo-jsonlint): jsonlint in Duo.
 - [duo-env](https://github.com/jasonkuhrt/duo-env) Expose process.env
