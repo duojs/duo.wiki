@@ -19,7 +19,7 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-stylus](https://github.com/stephenmathieson/duo-stylus): Compile stylus files in Duo
 - [duo-hogan](https://github.com/tetsuo/duo-hogan): Require [hogan](http://twitter.github.io/hogan.js/) templates in Duo.
 - [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
-- [duosass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
+- [duo-sass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
 - [duo-toml](https://github.com/duojs/toml): Require `.toml` files in duo.
 
 #### Transformations
