@@ -34,3 +34,4 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-jsonlint](https://github.com/kazupon/duo-jsonlint): jsonlint in Duo.
 - [duo-env](https://github.com/jasonkuhrt/duo-env) Expose process.env
 - [duo-suit-conformance](https://github.com/staygrimm/duo-suit-conformance): Run SUIT CSS conformance tests with Duo
+- [duo-consolidate](https://github.com/stephenmathieson/duo-consolidate): Implicit source transforms
