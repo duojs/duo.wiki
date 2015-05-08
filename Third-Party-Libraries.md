@@ -21,7 +21,7 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-handlebars](https://github.com/dominicbarnes/duo-handlebars): Precompile `require`d [Handlebars](http://handlebarsjs.com/) templates
 - [duo-sass](https://github.com/duojs/sass): Transpile [Sass](http://sass-lang.com) to CSS with Duo.
 - [duo-toml](https://github.com/duojs/toml): Require `.toml` files in duo.
-- [duo-markdown](https://github.com/staygrimm/duo-markdown): Require `.md` files in duo.
+- [duo-markdown](https://github.com/staygrimm/duo-markdown): Require `.md` files as strings of html in duo.
 
 #### Transformations
 - [duo-myth](https://github.com/duojs/myth): Transform css using [myth](https://github.com/segmentio/myth)
