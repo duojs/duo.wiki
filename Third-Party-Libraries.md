@@ -30,6 +30,7 @@ If you have a plugin you'd like to add to the [duojs](http://github.com/duojs) o
 - [duo-autoprefixer](https://github.com/shinnn/duo-autoprefixer): [Autoprefixer](https://github.com/ai/autoprefixer) for Duo.
 - [duo-6to5](https://github.com/bdo-labs/duo-6to5): Convert ES6 JavaScript into ES5 via [6to5](https://github.com/6to5/6to5)
 - [duo-istanbul](https://github.com/poying/duo-istanbul): [Istanbul](https://github.com/gotwarlost/istanbul) for Duo.
+- [duo-postcss](https://github.com/hhsnopek/duo-postcss): Convert [Postcss](https://github.com/postcss/postcss) into css
 
 #### Other
 - [duo-gulp](https://github.com/duojs/gulp): Wrap gulp transforms into Duo-compatible transforms.
